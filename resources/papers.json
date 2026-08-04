@@ -1,0 +1,2548 @@
+[
+ {
+  "theme": "Foundations",
+  "order": 1,
+  "title": "Deep Residual Learning for Image Recognition",
+  "authors": "He, Zhang, Ren, Sun",
+  "venue": "CVPR",
+  "year": 2016,
+  "subtheme": "ResNet",
+  "importance": 5,
+  "difficulty": 2,
+  "reading_time": "40 min",
+  "prereqs": [],
+  "arxiv": "https://arxiv.org/abs/1512.03385",
+  "code": "https://github.com/KaimingHe/deep-residual-networks",
+  "project": ""
+ },
+ {
+  "theme": "Foundations",
+  "order": 2,
+  "title": "Layer Normalization",
+  "authors": "Ba, Kiros, Hinton",
+  "venue": "arXiv",
+  "year": 2016,
+  "subtheme": "Normalization",
+  "importance": 4,
+  "difficulty": 2,
+  "reading_time": "25 min",
+  "prereqs": [],
+  "arxiv": "https://arxiv.org/abs/1607.06450",
+  "code": "https://github.com/ryankiros/layer-norm",
+  "project": ""
+ },
+ {
+  "theme": "Foundations",
+  "order": 3,
+  "title": "Train Short, Test Long: Attention with Linear Biases Enables Input Length Extrapolation",
+  "authors": "Press, Smith, Lewis",
+  "venue": "ICLR",
+  "year": 2022,
+  "subtheme": "Positional Encoding",
+  "importance": 4,
+  "difficulty": 4,
+  "reading_time": "40 min",
+  "prereqs": [
+   "Attention Is All You Need"
+  ],
+  "arxiv": "https://arxiv.org/abs/2108.12409",
+  "code": "https://github.com/ofirpress/attention_with_linear_biases",
+  "project": ""
+ },
+ {
+  "theme": "Foundations",
+  "order": 4,
+  "title": "Scaling Laws for Neural Language Models",
+  "authors": "Kaplan, McCandlish, Henighan, et al.",
+  "venue": "arXiv",
+  "year": 2020,
+  "subtheme": "Scaling Laws",
+  "importance": 5,
+  "difficulty": 3,
+  "reading_time": "50 min",
+  "prereqs": [
+   "Attention Is All You Need"
+  ],
+  "arxiv": "https://arxiv.org/abs/2001.08361",
+  "code": "",
+  "project": ""
+ },
+ {
+  "theme": "Transformer_LLM_Architecture",
+  "order": 1,
+  "title": "Attention Is All You Need",
+  "authors": "Vaswani, Shazeer, Parmar, et al.",
+  "venue": "NeurIPS",
+  "year": 2017,
+  "subtheme": "Transformer",
+  "importance": 5,
+  "difficulty": 3,
+  "reading_time": "60 min",
+  "prereqs": [],
+  "arxiv": "https://arxiv.org/abs/1706.03762",
+  "code": "https://github.com/tensorflow/tensor2tensor",
+  "project": ""
+ },
+ {
+  "theme": "Transformer_LLM_Architecture",
+  "order": 2,
+  "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+  "authors": "Devlin, Chang, Lee, Toutanova",
+  "venue": "NAACL",
+  "year": 2019,
+  "subtheme": "BERT",
+  "importance": 5,
+  "difficulty": 3,
+  "reading_time": "50 min",
+  "prereqs": [
+   "Attention Is All You Need"
+  ],
+  "arxiv": "https://arxiv.org/abs/1810.04805",
+  "code": "https://github.com/google-research/bert",
+  "project": ""
+ },
+ {
+  "theme": "Transformer_LLM_Architecture",
+  "order": 3,
+  "title": "Improving Language Understanding by Generative Pre-Training",
+  "authors": "Radford, Narasimhan, Salimans, Sutskever",
+  "venue": "OpenAI Technical Report",
+  "year": 2018,
+  "subtheme": "GPT",
+  "importance": 5,
+  "difficulty": 3,
+  "reading_time": "40 min",
+  "prereqs": [
+   "Attention Is All You Need"
+  ],
+  "arxiv": "",
+  "code": "https://github.com/openai/finetune-transformer-lm",
+  "project": ""
+ },
+ {
+  "theme": "Transformer_LLM_Architecture",
+  "order": 4,
+  "title": "Language Models are Unsupervised Multitask Learners",
+  "authors": "Radford, Wu, Child, et al.",
+  "venue": "OpenAI Technical Report",
+  "year": 2019,
+  "subtheme": "GPT-2",
+  "importance": 5,
+  "difficulty": 3,
+  "reading_time": "40 min",
+  "prereqs": [
+   "Improving Language Understanding by Generative Pre-Training"
+  ],
+  "arxiv": "",
+  "code": "https://github.com/openai/gpt-2",
+  "project": ""
+ },
+ {
+  "theme": "Transformer_LLM_Architecture",
+  "order": 5,
+  "title": "Language Models are Few-Shot Learners",
+  "authors": "Brown, Mann, Ryder, et al.",
+  "venue": "NeurIPS",
+  "year": 2020,
+  "subtheme": "GPT-3",
+  "importance": 5,
+  "difficulty": 3,
+  "reading_time": "75 min",
+  "prereqs": [
+   "Language Models are Unsupervised Multitask Learners",
+   "Scaling Laws for Neural Language Models"
+  ],
+  "arxiv": "https://arxiv.org/abs/2005.14165",
+  "code": "https://github.com/openai/gpt-3",
+  "project": ""
+ },
+ {
+  "theme": "Transformer_LLM_Architecture",
+  "order": 6,
+  "title": "PaLM: Scaling Language Modeling with Pathways",
+  "authors": "Chowdhery, Narang, Devlin, et al.",
+  "venue": "JMLR",
+  "year": 2023,
+  "subtheme": "PaLM",
+  "importance": 4,
+  "difficulty": 3,
+  "reading_time": "60 min",
+  "prereqs": [
+   "Language Models are Few-Shot Learners"
+  ],
+  "arxiv": "https://arxiv.org/abs/2204.02311",
+  "code": "",
+  "project": "https://research.google/blog/pathways-language-model-palm-scaling-to-540-billion-parameters-for-breakthrough-performance/"
+ },
+ {
+  "theme": "Transformer_LLM_Architecture",
+  "order": 7,
+  "title": "Training Compute-Optimal Large Language Models",
+  "authors": "Hoffmann, Borgeaud, Mensch, et al.",
+  "venue": "NeurIPS",
+  "year": 2022,
+  "subtheme": "Chinchilla",
+  "importance": 5,
+  "difficulty": 3,
+  "reading_time": "50 min",
+  "prereqs": [
+   "Scaling Laws for Neural Language Models"
+  ],
+  "arxiv": "https://arxiv.org/abs/2203.15556",
+  "code": "",
+  "project": ""
+ },
+ {
+  "theme": "Transformer_LLM_Architecture",
+  "order": 8,
+  "title": "LLaMA: Open and Efficient Foundation Language Models",
+  "authors": "Touvron, Lavril, Izacard, et al.",
+  "venue": "arXiv",
+  "year": 2023,
+  "subtheme": "LLaMA",
+  "importance": 5,
+  "difficulty": 3,
+  "reading_time": "55 min",
+  "prereqs": [
+   "Training Compute-Optimal Large Language Models"
+  ],
+  "arxiv": "https://arxiv.org/abs/2302.13971",
+  "code": "https://github.com/facebookresearch/llama",
+  "project": "https://ai.meta.com/blog/large-language-model-llama-meta-ai/"
+ },
+ {
+  "theme": "Transformer_LLM_Architecture",
+  "order": 9,
+  "title": "Llama 2: Open Foundation and Fine-Tuned Chat Models",
+  "authors": "Touvron, Martin, Stone, et al.",
+  "venue": "arXiv",
+  "year": 2023,
+  "subtheme": "LLaMA 2",
+  "importance": 4,
+  "difficulty": 3,
+  "reading_time": "60 min",
+  "prereqs": [
+   "LLaMA: Open and Efficient Foundation Language Models"
+  ],
+  "arxiv": "https://arxiv.org/abs/2307.09288",
+  "code": "https://github.com/facebookresearch/llama",
+  "project": "https://ai.meta.com/blog/llama-2/"
+ },
+ {
+  "theme": "Transformer_LLM_Architecture",
+  "order": 10,
+  "title": "The Llama 3 Herd of Models",
+  "authors": "Grattafiori, Dubey, Jauhri, et al.",
+  "venue": "arXiv",
+  "year": 2024,
+  "subtheme": "LLaMA 3",
+  "importance": 4,
+  "difficulty": 3,
+  "reading_time": "70 min",
+  "prereqs": [
+   "Llama 2: Open Foundation and Fine-Tuned Chat Models"
+  ],
+  "arxiv": "https://arxiv.org/abs/2407.21783",
+  "code": "https://github.com/meta-llama/llama3",
+  "project": "https://llama.meta.com/"
+ },
+ {
+  "theme": "Transformer_LLM_Architecture",
+  "order": 11,
+  "title": "Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer",
+  "authors": "Shazeer, Mirhoseini, Maziarz, Davis, Le, Hinton, Dean",
+  "venue": "ICLR",
+  "year": 2017,
+  "subtheme": "MoE",
+  "importance": 4,
+  "difficulty": 4,
+  "reading_time": "45 min",
+  "prereqs": [
+   "Attention Is All You Need"
+  ],
+  "arxiv": "https://arxiv.org/abs/1701.06538",
+  "code": "",
+  "project": ""
+ },
+ {
+  "theme": "Transformer_LLM_Architecture",
+  "order": 12,
+  "title": "Mixtral of Experts",
+  "authors": "Jiang, Sablayrolles, Roux, et al.",
+  "venue": "arXiv",
+  "year": 2024,
+  "subtheme": "MoE",
+  "importance": 4,
+  "difficulty": 3,
+  "reading_time": "40 min",
+  "prereqs": [
+   "Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer",
+   "LLaMA: Open and Efficient Foundation Language Models"
+  ],
+  "arxiv": "https://arxiv.org/abs/2401.04088",
+  "code": "https://github.com/mistralai/mistral-inference",
+  "project": "https://mistral.ai/news/mixtral-of-experts/"
+ },
+ {
+  "theme": "Transformer_LLM_Architecture",
+  "order": 13,
+  "title": "Mamba: Linear-Time Sequence Modeling with Selective State Spaces",
+  "authors": "Gu, Dao",
+  "venue": "COLM",
+  "year": 2024,
+  "subtheme": "Mamba",
+  "importance": 4,
+  "difficulty": 5,
+  "reading_time": "70 min",
+  "prereqs": [
+   "Attention Is All You Need"
+  ],
+  "arxiv": "https://arxiv.org/abs/2312.00752",
+  "code": "https://github.com/state-spaces/mamba",
+  "project": ""
+ },
+ {
+  "theme": "Transformer_LLM_Architecture",
+  "order": 14,
+  "title": "RWKV: Reinventing RNNs for the Transformer Era",
+  "authors": "Peng, Alcaide, Anthony, et al.",
+  "venue": "EMNLP Findings",
+  "year": 2023,
+  "subtheme": "RWKV",
+  "importance": 3,
+  "difficulty": 4,
+  "reading_time": "55 min",
+  "prereqs": [
+   "Attention Is All You Need"
+  ],
+  "arxiv": "https://arxiv.org/abs/2305.13048",
+  "code": "https://github.com/BlinkDL/RWKV-LM",
+  "project": "https://www.rwkv.com/"
+ },
+ {
+  "theme": "Transformer_LLM_Architecture",
+  "order": 15,
+  "title": "Longformer: The Long-Document Transformer",
+  "authors": "Beltagy, Peters, Cohan",
+  "venue": "arXiv",
+  "year": 2020,
+  "subtheme": "Long Context",
+  "importance": 3,
+  "difficulty": 3,
+  "reading_time": "40 min",
+  "prereqs": [
+   "Attention Is All You Need"
+  ],
+  "arxiv": "https://arxiv.org/abs/2004.05150",
+  "code": "https://github.com/allenai/longformer",
+  "project": ""
+ },
+ {
+  "theme": "Transformer_LLM_Architecture",
+  "order": 16,
+  "title": "Lost in the Middle: How Language Models Use Long Contexts",
+  "authors": "Liu, Lin, Hewitt, Paranjape, Bevilacqua, Petroni, Liang",
+  "venue": "TACL",
+  "year": 2024,
+  "subtheme": "Long Context",
+  "importance": 4,
+  "difficulty": 2,
+  "reading_time": "35 min",
+  "prereqs": [
+   "Longformer: The Long-Document Transformer"
+  ],
+  "arxiv": "https://arxiv.org/abs/2307.03172",
+  "code": "https://github.com/nelson-liu/lost-in-the-middle",
+  "project": ""
+ },
+ {
+  "theme": "Training",
+  "order": 1,
+  "title": "Training Deep Nets with Sublinear Memory Cost",
+  "authors": "Chen, Xu, Zhang, Guestrin",
+  "venue": "arXiv",
+  "year": 2016,
+  "subtheme": "Gradient Checkpointing",
+  "importance": 3,
+  "difficulty": 3,
+  "reading_time": "35 min",
+  "prereqs": [
+   "Backpropagation"
+  ],
+  "arxiv": "https://arxiv.org/abs/1604.06174",
+  "code": "https://github.com/dmlc/mxnet-memonger",
+  "project": ""
+ },
+ {
+  "theme": "Training",
+  "order": 2,
+  "title": "Mixed Precision Training",
+  "authors": "Micikevicius, Narang, Alben, et al.",
+  "venue": "ICLR",
+  "year": 2018,
+  "subtheme": "Mixed Precision",
+  "importance": 4,
+  "difficulty": 3,
+  "reading_time": "40 min",
+  "prereqs": [],
+  "arxiv": "https://arxiv.org/abs/1710.03740",
+  "code": "https://github.com/NVIDIA/apex",
+  "project": ""
+ },
+ {
+  "theme": "Training",
+  "order": 3,
+  "title": "Parameter-Efficient Transfer Learning for NLP",
+  "authors": "Houlsby, Giurgiu, Jastrzebski, et al.",
+  "venue": "ICML",
+  "year": 2019,
+  "subtheme": "PEFT",
+  "importance": 4,
+  "difficulty": 3,
+  "reading_time": "40 min",
+  "prereqs": [
+   "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding"
+  ],
+  "arxiv": "https://arxiv.org/abs/1902.00751",
+  "code": "https://github.com/google-research/adapter-bert",
+  "project": ""
+ },
+ {
+  "theme": "Training",
+  "order": 4,
+  "title": "Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism",
+  "authors": "Shoeybi, Patwary, Puri, et al.",
+  "venue": "arXiv",
+  "year": 2019,
+  "subtheme": "Tensor Parallelism",
+  "importance": 5,
+  "difficulty": 4,
+  "reading_time": "55 min",
+  "prereqs": [
+   "Attention Is All You Need"
+  ],
+  "arxiv": "https://arxiv.org/abs/1909.08053",
+  "code": "https://github.com/NVIDIA/Megatron-LM",
+  "project": ""
+ },
+ {
+  "theme": "Training",
+  "order": 5,
+  "title": "GPipe: Efficient Training of Giant Neural Networks using Pipeline Parallelism",
+  "authors": "Huang, Cheng, Bapna, et al.",
+  "venue": "NeurIPS",
+  "year": 2019,
+  "subtheme": "Pipeline Parallelism",
+  "importance": 4,
+  "difficulty": 4,
+  "reading_time": "45 min",
+  "prereqs": [
+   "Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism"
+  ],
+  "arxiv": "https://arxiv.org/abs/1811.06965",
+  "code": "https://github.com/tensorflow/lingvo/blob/master/lingvo/core/gpipe.py",
+  "project": ""
+ },
+ {
+  "theme": "Training",
+  "order": 6,
+  "title": "ZeRO: Memory Optimizations Toward Training Trillion Parameter Models",
+  "authors": "Rajbhandari, Rasley, Ruwase, He",
+  "venue": "SC",
+  "year": 2020,
+  "subtheme": "ZeRO",
+  "importance": 5,
+  "difficulty": 4,
+  "reading_time": "50 min",
+  "prereqs": [
+   "Mixed Precision Training",
+   "Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism"
+  ],
+  "arxiv": "https://arxiv.org/abs/1910.02054",
+  "code": "https://github.com/microsoft/DeepSpeed",
+  "project": ""
+ },
+ {
+  "theme": "Training",
+  "order": 7,
+  "title": "DeepSpeed: System Optimizations Enable Training Deep Learning Models with Over 100 Billion Parameters",
+  "authors": "Rasley, Rajbhandari, Ruwase, He",
+  "venue": "KDD",
+  "year": 2020,
+  "subtheme": "DeepSpeed",
+  "importance": 4,
+  "difficulty": 4,
+  "reading_time": "40 min",
+  "prereqs": [
+   "ZeRO: Memory Optimizations Toward Training Trillion Parameter Models"
+  ],
+  "arxiv": "",
+  "code": "https://github.com/microsoft/DeepSpeed",
+  "project": ""
+ },
+ {
+  "theme": "Training",
+  "order": 8,
+  "title": "GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding",
+  "authors": "Lepikhin, Lee, Xu, et al.",
+  "venue": "ICLR",
+  "year": 2021,
+  "subtheme": "Expert Parallelism",
+  "importance": 4,
+  "difficulty": 4,
+  "reading_time": "45 min",
+  "prereqs": [
+   "Outrageously Large Neural Networks: The Sparsely-Gated Mixture-of-Experts Layer"
+  ],
+  "arxiv": "https://arxiv.org/abs/2006.16668",
+  "code": "",
+  "project": ""
+ },
+ {
+  "theme": "Training",
+  "order": 9,
+  "title": "PyTorch FSDP: Experiences on Scaling Fully Sharded Data Parallel",
+  "authors": "Zhao, Gu, Varma, et al.",
+  "venue": "VLDB",
+  "year": 2023,
+  "subtheme": "FSDP",
+  "importance": 4,
+  "difficulty": 4,
+  "reading_time": "40 min",
+  "prereqs": [
+   "ZeRO: Memory Optimizations Toward Training Trillion Parameter Models"
+  ],
+  "arxiv": "https://arxiv.org/abs/2304.11277",
+  "code": "https://github.com/pytorch/pytorch/tree/main/torch/distributed/fsdp",
+  "project": "https://docs.pytorch.org/docs/stable/fsdp.html"
+ },
+ {
+  "theme": "Training",
+  "order": 10,
+  "title": "Reducing Activation Recomputation in Large Transformer Models",
+  "authors": "Korthikanti, Casper, Lym, et al.",
+  "venue": "MLSys",
+  "year": 2023,
+  "subtheme": "Gradient Checkpointing",
+  "importance": 3,
+  "difficulty": 4,
+  "reading_time": "40 min",
+  "prereqs": [
+   "Training Deep Nets with Sublinear Memory Cost",
+   "Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism"
+  ],
+  "arxiv": "https://arxiv.org/abs/2205.05198",
+  "code": "https://github.com/NVIDIA/Megatron-LM",
+  "project": ""
+ },
+ {
+  "theme": "Training",
+  "order": 11,
+  "title": "FP8 Formats for Deep Learning",
+  "authors": "Micikevicius, Stosic, Burgess, et al.",
+  "venue": "arXiv",
+  "year": 2022,
+  "subtheme": "FP8",
+  "importance": 3,
+  "difficulty": 3,
+  "reading_time": "30 min",
+  "prereqs": [
+   "Mixed Precision Training"
+  ],
+  "arxiv": "https://arxiv.org/abs/2209.05433",
+  "code": "https://github.com/NVIDIA/TransformerEngine",
+  "project": ""
+ },
+ {
+  "theme": "Training",
+  "order": 12,
+  "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+  "authors": "Hu, Shen, Wallis, et al.",
+  "venue": "ICLR",
+  "year": 2022,
+  "subtheme": "LoRA",
+  "importance": 5,
+  "difficulty": 3,
+  "reading_time": "40 min",
+  "prereqs": [
+   "Parameter-Efficient Transfer Learning for NLP"
+  ],
+  "arxiv": "https://arxiv.org/abs/2106.09685",
+  "code": "https://github.com/microsoft/LoRA",
+  "project": ""
+ },
+ {
+  "theme": "Training",
+  "order": 13,
+  "title": "QLoRA: Efficient Finetuning of Quantized LLMs",
+  "authors": "Dettmers, Pagnoni, Holtzman, Zettlemoyer",
+  "venue": "NeurIPS",
+  "year": 2023,
+  "subtheme": "QLoRA",
+  "importance": 5,
+  "difficulty": 4,
+  "reading_time": "45 min",
+  "prereqs": [
+   "LoRA: Low-Rank Adaptation of Large Language Models"
+  ],
+  "arxiv": "https://arxiv.org/abs/2305.14314",
+  "code": "https://github.com/artidoro/qlora",
+  "project": ""
+ },
+ {
+  "theme": "Training",
+  "order": 14,
+  "title": "Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM",
+  "authors": "Narayanan, Shoeybi, Casper, et al.",
+  "venue": "SC",
+  "year": 2021,
+  "subtheme": "Tensor + Pipeline Parallelism",
+  "importance": 4,
+  "difficulty": 5,
+  "reading_time": "55 min",
+  "prereqs": [
+   "Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism",
+   "GPipe: Efficient Training of Giant Neural Networks using Pipeline Parallelism"
+  ],
+  "arxiv": "https://arxiv.org/abs/2104.04473",
+  "code": "https://github.com/NVIDIA/Megatron-LM",
+  "project": ""
+ },
+ {
+  "theme": "Alignment",
+  "order": 1,
+  "title": "Deep Reinforcement Learning from Human Preferences",
+  "authors": "Christiano, Leike, Brown, et al.",
+  "venue": "NeurIPS",
+  "year": 2017,
+  "subtheme": "RLHF",
+  "importance": 5,
+  "difficulty": 4,
+  "reading_time": "50 min",
+  "prereqs": [],
+  "arxiv": "https://arxiv.org/abs/1706.03741",
+  "code": "https://github.com/nottombrown/rl-teacher",
+  "project": ""
+ },
+ {
+  "theme": "Alignment",
+  "order": 2,
+  "title": "Learning to Summarize from Human Feedback",
+  "authors": "Stiennon, Ouyang, Wu, et al.",
+  "venue": "NeurIPS",
+  "year": 2020,
+  "subtheme": "Reward Modeling",
+  "importance": 4,
+  "difficulty": 3,
+  "reading_time": "45 min",
+  "prereqs": [
+   "Deep Reinforcement Learning from Human Preferences"
+  ],
+  "arxiv": "https://arxiv.org/abs/2009.01325",
+  "code": "https://github.com/openai/summarize-from-feedback",
+  "project": ""
+ },
+ {
+  "theme": "Alignment",
+  "order": 3,
+  "title": "Training Language Models to Follow Instructions with Human Feedback",
+  "authors": "Ouyang, Wu, Jiang, et al.",
+  "venue": "NeurIPS",
+  "year": 2022,
+  "subtheme": "RLHF",
+  "importance": 5,
+  "difficulty": 4,
+  "reading_time": "55 min",
+  "prereqs": [
+   "Learning to Summarize from Human Feedback"
+  ],
+  "arxiv": "https://arxiv.org/abs/2203.02155",
+  "code": "",
+  "project": ""
+ },
+ {
+  "theme": "Alignment",
+  "order": 4,
+  "title": "Constitutional AI: Harmlessness from AI Feedback",
+  "authors": "Bai, Kadavath, Kundu, et al.",
+  "venue": "arXiv (Anthropic)",
+  "year": 2022,
+  "subtheme": "Constitutional AI",
+  "importance": 5,
+  "difficulty": 3,
+  "reading_time": "50 min",
+  "prereqs": [
+   "Training Language Models to Follow Instructions with Human Feedback"
+  ],
+  "arxiv": "https://arxiv.org/abs/2212.08073",
+  "code": "",
+  "project": "https://www.anthropic.com/research/constitutional-ai-harmlessness-from-ai-feedback"
+ },
+ {
+  "theme": "Alignment",
+  "order": 5,
+  "title": "Direct Preference Optimization: Your Language Model is Secretly a Reward Model",
+  "authors": "Rafailov, Sharma, Mitchell, et al.",
+  "venue": "NeurIPS",
+  "year": 2023,
+  "subtheme": "DPO",
+  "importance": 5,
+  "difficulty": 4,
+  "reading_time": "50 min",
+  "prereqs": [
+   "Training Language Models to Follow Instructions with Human Feedback"
+  ],
+  "arxiv": "https://arxiv.org/abs/2305.18290",
+  "code": "https://github.com/eric-mitchell/direct-preference-optimization",
+  "project": ""
+ },
+ {
+  "theme": "Alignment",
+  "order": 6,
+  "title": "A General Theoretical Paradigm to Understand Learning from Human Preferences",
+  "authors": "Azar, Rowland, Piot, et al.",
+  "venue": "AISTATS",
+  "year": 2024,
+  "subtheme": "IPO",
+  "importance": 3,
+  "difficulty": 5,
+  "reading_time": "50 min",
+  "prereqs": [
+   "Direct Preference Optimization: Your Language Model is Secretly a Reward Model"
+  ],
+  "arxiv": "https://arxiv.org/abs/2310.12036",
+  "code": "",
+  "project": ""
+ },
+ {
+  "theme": "Alignment",
+  "order": 7,
+  "title": "ORPO: Monolithic Preference Optimization without Reference Model",
+  "authors": "Hong, Lee, Thorne",
+  "venue": "EMNLP",
+  "year": 2024,
+  "subtheme": "ORPO",
+  "importance": 3,
+  "difficulty": 3,
+  "reading_time": "35 min",
+  "prereqs": [
+   "Direct Preference Optimization: Your Language Model is Secretly a Reward Model"
+  ],
+  "arxiv": "https://arxiv.org/abs/2403.07691",
+  "code": "https://github.com/xfactlab/orpo",
+  "project": ""
+ },
+ {
+  "theme": "Alignment",
+  "order": 8,
+  "title": "KTO: Model Alignment as Prospect Theoretic Optimization",
+  "authors": "Ethayarajh, Xu, Muennighoff, Jurafsky, Kiela",
+  "venue": "ICML",
+  "year": 2024,
+  "subtheme": "Preference Optimization",
+  "importance": 3,
+  "difficulty": 4,
+  "reading_time": "40 min",
+  "prereqs": [
+   "Direct Preference Optimization: Your Language Model is Secretly a Reward Model"
+  ],
+  "arxiv": "https://arxiv.org/abs/2402.01306",
+  "code": "https://github.com/ContextualAI/HALOs",
+  "project": ""
+ },
+ {
+  "theme": "Alignment",
+  "order": 9,
+  "title": "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+  "authors": "Shao, Wang, Zhu, et al.",
+  "venue": "arXiv (DeepSeek)",
+  "year": 2024,
+  "subtheme": "GRPO",
+  "importance": 4,
+  "difficulty": 4,
+  "reading_time": "50 min",
+  "prereqs": [
+   "Training Language Models to Follow Instructions with Human Feedback"
+  ],
+  "arxiv": "https://arxiv.org/abs/2402.03300",
+  "code": "https://github.com/deepseek-ai/DeepSeek-Math",
+  "project": ""
+ },
+ {
+  "theme": "Reasoning",
+  "order": 1,
+  "title": "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models",
+  "authors": "Wei, Wang, Schuurmans, Bosma, Ichter, Xia, Chi, Le, Zhou",
+  "venue": "NeurIPS",
+  "year": 2022,
+  "subtheme": "Chain of Thought",
+  "importance": 5,
+  "difficulty": 2,
+  "reading_time": "40 min",
+  "prereqs": [
+   "Language Models are Few-Shot Learners"
+  ],
+  "arxiv": "https://arxiv.org/abs/2201.11903",
+  "code": "",
+  "project": ""
+ },
+ {
+  "theme": "Reasoning",
+  "order": 2,
+  "title": "Self-Consistency Improves Chain of Thought Reasoning in Language Models",
+  "authors": "Wang, Wei, Schuurmans, Le, Chi, Narang, Chowdhery, Zhou",
+  "venue": "ICLR",
+  "year": 2023,
+  "subtheme": "Self Consistency",
+  "importance": 4,
+  "difficulty": 2,
+  "reading_time": "30 min",
+  "prereqs": [
+   "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models"
+  ],
+  "arxiv": "https://arxiv.org/abs/2203.11171",
+  "code": "",
+  "project": ""
+ },
+ {
+  "theme": "Reasoning",
+  "order": 3,
+  "title": "Least-to-Most Prompting Enables Complex Reasoning in Large Language Models",
+  "authors": "Zhou, Sch\u00e4rli, Hou, Wei, Scales, Wang, Schuurmans, Cui, Bousquet, Le, Chi",
+  "venue": "ICLR",
+  "year": 2023,
+  "subtheme": "Least-to-Most",
+  "importance": 3,
+  "difficulty": 2,
+  "reading_time": "30 min",
+  "prereqs": [
+   "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models"
+  ],
+  "arxiv": "https://arxiv.org/abs/2205.10625",
+  "code": "",
+  "project": ""
+ },
+ {
+  "theme": "Reasoning",
+  "order": 4,
+  "title": "Program of Thoughts Prompting: Disentangling Computation from Reasoning for Numerical Reasoning Tasks",
+  "authors": "Chen, Ma, Wang, Cohen",
+  "venue": "TMLR",
+  "year": 2023,
+  "subtheme": "Program of Thoughts",
+  "importance": 3,
+  "difficulty": 3,
+  "reading_time": "35 min",
+  "prereqs": [
+   "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models"
+  ],
+  "arxiv": "https://arxiv.org/abs/2211.12588",
+  "code": "https://github.com/TIGER-AI-Lab/Program-of-Thoughts",
+  "project": ""
+ },
+ {
+  "theme": "Reasoning",
+  "order": 5,
+  "title": "Tree of Thoughts: Deliberate Problem Solving with Large Language Models",
+  "authors": "Yao, Yu, Zhao, Shafran, Griffiths, Cao, Narasimhan",
+  "venue": "NeurIPS",
+  "year": 2023,
+  "subtheme": "Tree of Thoughts",
+  "importance": 5,
+  "difficulty": 3,
+  "reading_time": "45 min",
+  "prereqs": [
+   "Self-Consistency Improves Chain of Thought Reasoning in Language Models"
+  ],
+  "arxiv": "https://arxiv.org/abs/2305.10601",
+  "code": "https://github.com/princeton-nlp/tree-of-thought-llm",
+  "project": ""
+ },
+ {
+  "theme": "Reasoning",
+  "order": 6,
+  "title": "STaR: Bootstrapping Reasoning With Reasoning",
+  "authors": "Zelikman, Wu, Mu, Goodman",
+  "venue": "NeurIPS",
+  "year": 2022,
+  "subtheme": "STaR",
+  "importance": 4,
+  "difficulty": 3,
+  "reading_time": "40 min",
+  "prereqs": [
+   "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models"
+  ],
+  "arxiv": "https://arxiv.org/abs/2203.14465",
+  "code": "https://github.com/ezelikman/STaR",
+  "project": ""
+ },
+ {
+  "theme": "Reasoning",
+  "order": 7,
+  "title": "Let's Verify Step by Step",
+  "authors": "Lightman, Kosaraju, Burda, Edwards, Baker, Lee, Leike, Schulman, Sutskever, Cobbe",
+  "venue": "ICLR",
+  "year": 2024,
+  "subtheme": "Process Reward Models",
+  "importance": 4,
+  "difficulty": 3,
+  "reading_time": "40 min",
+  "prereqs": [
+   "STaR: Bootstrapping Reasoning With Reasoning"
+  ],
+  "arxiv": "https://arxiv.org/abs/2305.20050",
+  "code": "https://github.com/openai/prm800k",
+  "project": "https://openai.com/index/improving-mathematical-reasoning-with-process-supervision/"
+ },
+ {
+  "theme": "Reasoning",
+  "order": 8,
+  "title": "Quiet-STaR: Language Models Can Teach Themselves to Think Before Speaking",
+  "authors": "Zelikman, Harik, Shao, Jayasiri, Haber, Goodman",
+  "venue": "arXiv",
+  "year": 2024,
+  "subtheme": "Quiet-STaR",
+  "importance": 3,
+  "difficulty": 4,
+  "reading_time": "45 min",
+  "prereqs": [
+   "STaR: Bootstrapping Reasoning With Reasoning"
+  ],
+  "arxiv": "https://arxiv.org/abs/2403.09629",
+  "code": "https://github.com/ezelikman/quiet-star",
+  "project": ""
+ },
+ {
+  "theme": "Reasoning",
+  "order": 9,
+  "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+  "authors": "DeepSeek-AI",
+  "venue": "Nature",
+  "year": 2025,
+  "subtheme": "RL for Reasoning",
+  "importance": 5,
+  "difficulty": 4,
+  "reading_time": "55 min",
+  "prereqs": [
+   "Let's Verify Step by Step",
+   "DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models"
+  ],
+  "arxiv": "https://arxiv.org/abs/2501.12948",
+  "code": "https://github.com/deepseek-ai/DeepSeek-R1",
+  "project": ""
+ },
+ {
+  "theme": "Retrieval_RAG",
+  "order": 1,
+  "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+  "authors": "Karpukhin, O\u011fuz, Min, et al.",
+  "venue": "EMNLP",
+  "year": 2020,
+  "subtheme": "DPR",
+  "importance": 5,
+  "difficulty": 3,
+  "reading_time": "40 min",
+  "prereqs": [
+   "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding"
+  ],
+  "arxiv": "https://arxiv.org/abs/2004.04906",
+  "code": "https://github.com/facebookresearch/DPR",
+  "project": ""
+ },
+ {
+  "theme": "Retrieval_RAG",
+  "order": 2,
+  "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+  "authors": "Lewis, Perez, Piktus, et al.",
+  "venue": "NeurIPS",
+  "year": 2020,
+  "subtheme": "RAG",
+  "importance": 5,
+  "difficulty": 3,
+  "reading_time": "45 min",
+  "prereqs": [
+   "Dense Passage Retrieval for Open-Domain Question Answering"
+  ],
+  "arxiv": "https://arxiv.org/abs/2005.11401",
+  "code": "",
+  "project": ""
+ },
+ {
+  "theme": "Retrieval_RAG",
+  "order": 3,
+  "title": "ColBERT: Efficient and Effective Passage Search via Contextualized Late Interaction over BERT",
+  "authors": "Khattab, Zaharia",
+  "venue": "SIGIR",
+  "year": 2020,
+  "subtheme": "ColBERT",
+  "importance": 4,
+  "difficulty": 4,
+  "reading_time": "45 min",
+  "prereqs": [
+   "Dense Passage Retrieval for Open-Domain Question Answering"
+  ],
+  "arxiv": "https://arxiv.org/abs/2004.12832",
+  "code": "https://github.com/stanford-futuredata/ColBERT",
+  "project": ""
+ },
+ {
+  "theme": "Retrieval_RAG",
+  "order": 4,
+  "title": "Leveraging Passage Retrieval with Generative Models for Open Domain Question Answering",
+  "authors": "Izacard, Grave",
+  "venue": "EACL",
+  "year": 2021,
+  "subtheme": "FiD",
+  "importance": 4,
+  "difficulty": 3,
+  "reading_time": "35 min",
+  "prereqs": [
+   "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks"
+  ],
+  "arxiv": "https://arxiv.org/abs/2007.01282",
+  "code": "https://github.com/facebookresearch/FiD",
+  "project": ""
+ },
+ {
+  "theme": "Retrieval_RAG",
+  "order": 5,
+  "title": "Atlas: Few-shot Learning with Retrieval Augmented Language Models",
+  "authors": "Izacard, Lewis, Lomeli, et al.",
+  "venue": "JMLR",
+  "year": 2023,
+  "subtheme": "Atlas",
+  "importance": 3,
+  "difficulty": 4,
+  "reading_time": "50 min",
+  "prereqs": [
+   "Leveraging Passage Retrieval with Generative Models for Open Domain Question Answering"
+  ],
+  "arxiv": "https://arxiv.org/abs/2208.03299",
+  "code": "https://github.com/facebookresearch/atlas",
+  "project": ""
+ },
+ {
+  "theme": "Retrieval_RAG",
+  "order": 6,
+  "title": "Precise Zero-Shot Dense Retrieval without Relevance Labels",
+  "authors": "Gao, Ma, Lin, Callan",
+  "venue": "ACL",
+  "year": 2023,
+  "subtheme": "HyDE",
+  "importance": 3,
+  "difficulty": 3,
+  "reading_time": "30 min",
+  "prereqs": [
+   "Dense Passage Retrieval for Open-Domain Question Answering"
+  ],
+  "arxiv": "https://arxiv.org/abs/2212.10496",
+  "code": "https://github.com/texttron/hyde",
+  "project": ""
+ },
+ {
+  "theme": "Retrieval_RAG",
+  "order": 7,
+  "title": "RAPTOR: Recursive Abstractive Processing for Tree-Organized Retrieval",
+  "authors": "Sarthi, Abdullah, Tuli, et al.",
+  "venue": "ICLR",
+  "year": 2024,
+  "subtheme": "RAPTOR",
+  "importance": 3,
+  "difficulty": 3,
+  "reading_time": "35 min",
+  "prereqs": [
+   "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks"
+  ],
+  "arxiv": "https://arxiv.org/abs/2401.18059",
+  "code": "https://github.com/parthsarthi03/raptor",
+  "project": ""
+ },
+ {
+  "theme": "Retrieval_RAG",
+  "order": 8,
+  "title": "From Local to Global: A Graph RAG Approach to Query-Focused Summarization",
+  "authors": "Edge, Trinh, Cheng, et al.",
+  "venue": "arXiv (Microsoft Research)",
+  "year": 2024,
+  "subtheme": "GraphRAG",
+  "importance": 4,
+  "difficulty": 4,
+  "reading_time": "45 min",
+  "prereqs": [
+   "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks"
+  ],
+  "arxiv": "https://arxiv.org/abs/2404.16130",
+  "code": "https://github.com/microsoft/graphrag",
+  "project": "https://microsoft.github.io/graphrag/"
+ },
+ {
+  "theme": "Retrieval_RAG",
+  "order": 9,
+  "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+  "authors": "Asai, Wu, Wang, Sil, Hajishirzi",
+  "venue": "ICLR",
+  "year": 2024,
+  "subtheme": "Self-RAG",
+  "importance": 4,
+  "difficulty": 3,
+  "reading_time": "40 min",
+  "prereqs": [
+   "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks"
+  ],
+  "arxiv": "https://arxiv.org/abs/2310.11511",
+  "code": "https://github.com/AkariAsai/self-rag",
+  "project": "https://selfrag.github.io/"
+ },
+ {
+  "theme": "Agents",
+  "order": 1,
+  "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+  "authors": "Yao, Zhao, Yu, et al.",
+  "venue": "ICLR",
+  "year": 2023,
+  "subtheme": "ReAct",
+  "importance": 5,
+  "difficulty": 2,
+  "reading_time": "40 min",
+  "prereqs": [
+   "Chain-of-Thought Prompting Elicits Reasoning in Large Language Models"
+  ],
+  "arxiv": "https://arxiv.org/abs/2210.03629",
+  "code": "https://github.com/ysymyth/ReAct",
+  "project": "https://react-lm.github.io"
+ },
+ {
+  "theme": "Agents",
+  "order": 2,
+  "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+  "authors": "Schick, Dwivedi-Yu, Dess\u00ec, et al.",
+  "venue": "NeurIPS",
+  "year": 2023,
+  "subtheme": "Toolformer",
+  "importance": 4,
+  "difficulty": 3,
+  "reading_time": "40 min",
+  "prereqs": [
+   "Language Models are Few-Shot Learners"
+  ],
+  "arxiv": "https://arxiv.org/abs/2302.04761",
+  "code": "",
+  "project": ""
+ },
+ {
+  "theme": "Agents",
+  "order": 3,
+  "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+  "authors": "Shinn, Cassano, Berman, et al.",
+  "venue": "NeurIPS",
+  "year": 2023,
+  "subtheme": "Reflexion",
+  "importance": 4,
+  "difficulty": 3,
+  "reading_time": "40 min",
+  "prereqs": [
+   "ReAct: Synergizing Reasoning and Acting in Language Models"
+  ],
+  "arxiv": "https://arxiv.org/abs/2303.11366",
+  "code": "https://github.com/noahshinn/reflexion",
+  "project": ""
+ },
+ {
+  "theme": "Agents",
+  "order": 4,
+  "title": "Generative Agents: Interactive Simulacra of Human Behavior",
+  "authors": "Park, O'Brien, Cai, et al.",
+  "venue": "UIST",
+  "year": 2023,
+  "subtheme": "Memory",
+  "importance": 4,
+  "difficulty": 3,
+  "reading_time": "45 min",
+  "prereqs": [
+   "ReAct: Synergizing Reasoning and Acting in Language Models"
+  ],
+  "arxiv": "https://arxiv.org/abs/2304.03442",
+  "code": "https://github.com/joonspk-research/generative_agents",
+  "project": ""
+ },
+ {
+  "theme": "Agents",
+  "order": 5,
+  "title": "MemGPT: Towards LLMs as Operating Systems",
+  "authors": "Packer, Fang, Patil, et al.",
+  "venue": "arXiv",
+  "year": 2023,
+  "subtheme": "Memory",
+  "importance": 3,
+  "difficulty": 3,
+  "reading_time": "40 min",
+  "prereqs": [
+   "Generative Agents: Interactive Simulacra of Human Behavior"
+  ],
+  "arxiv": "https://arxiv.org/abs/2310.08560",
+  "code": "https://github.com/letta-ai/letta",
+  "project": "https://www.letta.com"
+ },
+ {
+  "theme": "Agents",
+  "order": 6,
+  "title": "Voyager: An Open-Ended Embodied Agent with Large Language Models",
+  "authors": "Wang, Xie, Jiang, et al.",
+  "venue": "TMLR",
+  "year": 2024,
+  "subtheme": "Planning",
+  "importance": 4,
+  "difficulty": 3,
+  "reading_time": "45 min",
+  "prereqs": [
+   "Reflexion: Language Agents with Verbal Reinforcement Learning"
+  ],
+  "arxiv": "https://arxiv.org/abs/2305.16291",
+  "code": "https://github.com/MineDojo/Voyager",
+  "project": "https://voyager.minedojo.org"
+ },
+ {
+  "theme": "Agents",
+  "order": 7,
+  "title": "CAMEL: Communicative Agents for \"Mind\" Exploration of Large Language Model Society",
+  "authors": "Li, Hammoud, Itani, Khizbullin, Ghanem",
+  "venue": "NeurIPS",
+  "year": 2023,
+  "subtheme": "Multi-agent Systems",
+  "importance": 3,
+  "difficulty": 3,
+  "reading_time": "40 min",
+  "prereqs": [
+   "ReAct: Synergizing Reasoning and Acting in Language Models"
+  ],
+  "arxiv": "https://arxiv.org/abs/2303.17760",
+  "code": "https://github.com/camel-ai/camel",
+  "project": "https://www.camel-ai.org"
+ },
+ {
+  "theme": "Agents",
+  "order": 8,
+  "title": "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation",
+  "authors": "Wu, Bansal, Zhang, et al.",
+  "venue": "arXiv (Microsoft)",
+  "year": 2023,
+  "subtheme": "Multi-agent Systems",
+  "importance": 4,
+  "difficulty": 3,
+  "reading_time": "40 min",
+  "prereqs": [
+   "CAMEL: Communicative Agents for \"Mind\" Exploration of Large Language Model Society"
+  ],
+  "arxiv": "https://arxiv.org/abs/2308.08155",
+  "code": "https://github.com/microsoft/autogen",
+  "project": "https://microsoft.github.io/autogen/stable/"
+ },
+ {
+  "theme": "Agents",
+  "order": 9,
+  "title": "MetaGPT: Meta Programming for a Multi-Agent Collaborative Framework",
+  "authors": "Hong, Zhuge, Chen, et al.",
+  "venue": "ICLR",
+  "year": 2024,
+  "subtheme": "Multi-agent Systems",
+  "importance": 3,
+  "difficulty": 3,
+  "reading_time": "40 min",
+  "prereqs": [
+   "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation"
+  ],
+  "arxiv": "https://arxiv.org/abs/2308.00352",
+  "code": "https://github.com/FoundationAgents/MetaGPT",
+  "project": ""
+ },
+ {
+  "theme": "Agents",
+  "order": 10,
+  "title": "WebArena: A Realistic Web Environment for Building Autonomous Agents",
+  "authors": "Zhou, Xu, Zhu, et al.",
+  "venue": "ICLR",
+  "year": 2024,
+  "subtheme": "WebArena",
+  "importance": 3,
+  "difficulty": 3,
+  "reading_time": "35 min",
+  "prereqs": [
+   "ReAct: Synergizing Reasoning and Acting in Language Models"
+  ],
+  "arxiv": "https://arxiv.org/abs/2307.13854",
+  "code": "https://github.com/web-arena-x/webarena",
+  "project": "https://webarena.dev"
+ },
+ {
+  "theme": "Agents",
+  "order": 11,
+  "title": "AgentBench: Evaluating LLMs as Agents",
+  "authors": "Liu, Yu, Zhang, et al.",
+  "venue": "ICLR",
+  "year": 2024,
+  "subtheme": "AgentBench",
+  "importance": 3,
+  "difficulty": 3,
+  "reading_time": "40 min",
+  "prereqs": [
+   "ReAct: Synergizing Reasoning and Acting in Language Models"
+  ],
+  "arxiv": "https://arxiv.org/abs/2308.03688",
+  "code": "https://github.com/THUDM/AgentBench",
+  "project": ""
+ },
+ {
+  "theme": "Agents",
+  "order": 12,
+  "title": "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering",
+  "authors": "Yang, Jimenez, Wettig, et al.",
+  "venue": "NeurIPS",
+  "year": 2024,
+  "subtheme": "SWE-Agent",
+  "importance": 4,
+  "difficulty": 3,
+  "reading_time": "40 min",
+  "prereqs": [
+   "ReAct: Synergizing Reasoning and Acting in Language Models"
+  ],
+  "arxiv": "https://arxiv.org/abs/2405.15793",
+  "code": "https://github.com/SWE-agent/SWE-agent",
+  "project": "https://swe-agent.com"
+ },
+ {
+  "theme": "Agents",
+  "order": 13,
+  "title": "OpenHands: An Open Platform for AI Software Developers as Generalist Agents",
+  "authors": "Wang, Li, Song, et al.",
+  "venue": "ICLR",
+  "year": 2025,
+  "subtheme": "OpenHands",
+  "importance": 3,
+  "difficulty": 3,
+  "reading_time": "40 min",
+  "prereqs": [
+   "SWE-agent: Agent-Computer Interfaces Enable Automated Software Engineering"
+  ],
+  "arxiv": "https://arxiv.org/abs/2407.16741",
+  "code": "https://github.com/OpenHands/OpenHands",
+  "project": "https://openhands.dev"
+ },
+ {
+  "theme": "Agents",
+  "order": 14,
+  "title": "Model Context Protocol Specification",
+  "authors": "Anthropic",
+  "venue": "Technical Specification",
+  "year": 2024,
+  "subtheme": "MCP",
+  "importance": 4,
+  "difficulty": 2,
+  "reading_time": "35 min",
+  "prereqs": [
+   "Toolformer: Language Models Can Teach Themselves to Use Tools"
+  ],
+  "arxiv": "",
+  "code": "https://github.com/modelcontextprotocol/modelcontextprotocol",
+  "project": "https://modelcontextprotocol.io"
+ },
+ {
+  "theme": "Agents",
+  "order": 15,
+  "title": "Agent2Agent (A2A) Protocol Specification",
+  "authors": "Google",
+  "venue": "Technical Specification",
+  "year": 2025,
+  "subtheme": "A2A",
+  "importance": 3,
+  "difficulty": 2,
+  "reading_time": "30 min",
+  "prereqs": [
+   "Model Context Protocol Specification"
+  ],
+  "arxiv": "",
+  "code": "https://github.com/a2aproject/A2A",
+  "project": "https://a2a-protocol.org"
+ },
+ {
+  "theme": "Serving",
+  "order": 1,
+  "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+  "authors": "Dao, Fu, Ermon, Rudra, R\u00e9",
+  "venue": "NeurIPS",
+  "year": 2022,
+  "subtheme": "FlashAttention",
+  "importance": 5,
+  "difficulty": 4,
+  "reading_time": "55 min",
+  "prereqs": [
+   "Attention Is All You Need"
+  ],
+  "arxiv": "https://arxiv.org/abs/2205.14135",
+  "code": "https://github.com/Dao-AILab/flash-attention",
+  "project": ""
+ },
+ {
+  "theme": "Serving",
+  "order": 2,
+  "title": "FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning",
+  "authors": "Dao",
+  "venue": "ICLR",
+  "year": 2024,
+  "subtheme": "FlashAttention-2",
+  "importance": 4,
+  "difficulty": 4,
+  "reading_time": "40 min",
+  "prereqs": [
+   "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness"
+  ],
+  "arxiv": "https://arxiv.org/abs/2307.08691",
+  "code": "https://github.com/Dao-AILab/flash-attention",
+  "project": ""
+ },
+ {
+  "theme": "Serving",
+  "order": 3,
+  "title": "Orca: A Distributed Serving System for Transformer-Based Generative Models",
+  "authors": "Yu, Jeong, Kim, Kim, Chun",
+  "venue": "OSDI",
+  "year": 2022,
+  "subtheme": "Continuous Batching",
+  "importance": 4,
+  "difficulty": 4,
+  "reading_time": "45 min",
+  "prereqs": [
+   "Attention Is All You Need"
+  ],
+  "arxiv": "",
+  "code": "",
+  "project": ""
+ },
+ {
+  "theme": "Serving",
+  "order": 4,
+  "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+  "authors": "Kwon, Li, Zhuang, et al.",
+  "venue": "SOSP",
+  "year": 2023,
+  "subtheme": "PagedAttention / vLLM",
+  "importance": 5,
+  "difficulty": 4,
+  "reading_time": "50 min",
+  "prereqs": [
+   "Orca: A Distributed Serving System for Transformer-Based Generative Models",
+   "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness"
+  ],
+  "arxiv": "https://arxiv.org/abs/2309.06180",
+  "code": "https://github.com/vllm-project/vllm",
+  "project": "https://vllm.ai/"
+ },
+ {
+  "theme": "Serving",
+  "order": 5,
+  "title": "Efficiently Scaling Transformer Inference",
+  "authors": "Pope, Douglas, Chowdhery, et al.",
+  "venue": "MLSys",
+  "year": 2023,
+  "subtheme": "KV Cache",
+  "importance": 4,
+  "difficulty": 4,
+  "reading_time": "45 min",
+  "prereqs": [
+   "Attention Is All You Need"
+  ],
+  "arxiv": "https://arxiv.org/abs/2211.05102",
+  "code": "",
+  "project": ""
+ },
+ {
+  "theme": "Serving",
+  "order": 6,
+  "title": "Fast Inference from Transformers via Speculative Decoding",
+  "authors": "Leviathan, Kalman, Matias",
+  "venue": "ICML",
+  "year": 2023,
+  "subtheme": "Speculative Decoding",
+  "importance": 4,
+  "difficulty": 3,
+  "reading_time": "40 min",
+  "prereqs": [
+   "Efficiently Scaling Transformer Inference"
+  ],
+  "arxiv": "https://arxiv.org/abs/2211.17192",
+  "code": "",
+  "project": ""
+ },
+ {
+  "theme": "Serving",
+  "order": 7,
+  "title": "Medusa: Simple LLM Inference Acceleration Framework with Multiple Decoding Heads",
+  "authors": "Cai, Li, Geng, et al.",
+  "venue": "ICML",
+  "year": 2024,
+  "subtheme": "Medusa",
+  "importance": 3,
+  "difficulty": 3,
+  "reading_time": "35 min",
+  "prereqs": [
+   "Fast Inference from Transformers via Speculative Decoding"
+  ],
+  "arxiv": "https://arxiv.org/abs/2401.10774",
+  "code": "https://github.com/FasterDecoding/Medusa",
+  "project": ""
+ },
+ {
+  "theme": "Serving",
+  "order": 8,
+  "title": "SGLang: Efficient Execution of Structured Language Model Programs",
+  "authors": "Zheng, Yin, Xie, et al.",
+  "venue": "NeurIPS",
+  "year": 2024,
+  "subtheme": "Prefix Caching / SGLang",
+  "importance": 4,
+  "difficulty": 4,
+  "reading_time": "45 min",
+  "prereqs": [
+   "Efficient Memory Management for Large Language Model Serving with PagedAttention"
+  ],
+  "arxiv": "https://arxiv.org/abs/2312.07104",
+  "code": "https://github.com/sgl-project/sglang",
+  "project": "https://sglang.ai"
+ },
+ {
+  "theme": "Serving",
+  "order": 9,
+  "title": "FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving",
+  "authors": "Ye, Chen, Lai, et al.",
+  "venue": "MLSys",
+  "year": 2025,
+  "subtheme": "FlashInfer",
+  "importance": 3,
+  "difficulty": 4,
+  "reading_time": "40 min",
+  "prereqs": [
+   "FlashAttention-2: Faster Attention with Better Parallelism and Work Partitioning",
+   "Efficient Memory Management for Large Language Model Serving with PagedAttention"
+  ],
+  "arxiv": "https://arxiv.org/abs/2501.01005",
+  "code": "https://github.com/flashinfer-ai/flashinfer",
+  "project": "https://flashinfer.ai"
+ },
+ {
+  "theme": "Serving",
+  "order": 10,
+  "title": "GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers",
+  "authors": "Frantar, Ashkboos, Hoefler, Alistarh",
+  "venue": "ICLR",
+  "year": 2023,
+  "subtheme": "Quantization",
+  "importance": 4,
+  "difficulty": 4,
+  "reading_time": "40 min",
+  "prereqs": [
+   "Attention Is All You Need"
+  ],
+  "arxiv": "https://arxiv.org/abs/2210.17323",
+  "code": "https://github.com/IST-DASLab/gptq",
+  "project": ""
+ },
+ {
+  "theme": "Serving",
+  "order": 11,
+  "title": "SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models",
+  "authors": "Xiao, Lin, Seznec, et al.",
+  "venue": "ICML",
+  "year": 2023,
+  "subtheme": "Quantization",
+  "importance": 4,
+  "difficulty": 3,
+  "reading_time": "35 min",
+  "prereqs": [
+   "GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers"
+  ],
+  "arxiv": "https://arxiv.org/abs/2211.10438",
+  "code": "https://github.com/mit-han-lab/smoothquant",
+  "project": "https://hanlab.mit.edu/projects/smoothquant"
+ },
+ {
+  "theme": "Serving",
+  "order": 12,
+  "title": "AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration",
+  "authors": "Lin, Tang, Tang, et al.",
+  "venue": "MLSys",
+  "year": 2024,
+  "subtheme": "Quantization",
+  "importance": 4,
+  "difficulty": 3,
+  "reading_time": "35 min",
+  "prereqs": [
+   "SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models"
+  ],
+  "arxiv": "https://arxiv.org/abs/2306.00978",
+  "code": "https://github.com/mit-han-lab/llm-awq",
+  "project": "https://hanlab.mit.edu/projects/awq"
+ },
+ {
+  "theme": "AI_Infrastructure",
+  "order": 1,
+  "title": "TensorFlow: A System for Large-Scale Machine Learning",
+  "authors": "Abadi, Barham, Chen, et al.",
+  "venue": "OSDI",
+  "year": 2016,
+  "subtheme": "Distributed Training",
+  "importance": 4,
+  "difficulty": 3,
+  "reading_time": "50 min",
+  "prereqs": [
+   "Backpropagation"
+  ],
+  "arxiv": "https://arxiv.org/abs/1605.08695",
+  "code": "https://github.com/tensorflow/tensorflow",
+  "project": "https://www.tensorflow.org/"
+ },
+ {
+  "theme": "AI_Infrastructure",
+  "order": 2,
+  "title": "Horovod: Fast and Easy Distributed Deep Learning in TensorFlow",
+  "authors": "Sergeev, Del Balso",
+  "venue": "arXiv",
+  "year": 2018,
+  "subtheme": "NCCL / Collective Comms",
+  "importance": 3,
+  "difficulty": 3,
+  "reading_time": "30 min",
+  "prereqs": [
+   "TensorFlow: A System for Large-Scale Machine Learning"
+  ],
+  "arxiv": "https://arxiv.org/abs/1802.05799",
+  "code": "https://github.com/horovod/horovod",
+  "project": ""
+ },
+ {
+  "theme": "AI_Infrastructure",
+  "order": 3,
+  "title": "PyTorch: An Imperative Style, High-Performance Deep Learning Library",
+  "authors": "Paszke, Gross, Massa, et al.",
+  "venue": "NeurIPS",
+  "year": 2019,
+  "subtheme": "Distributed Training",
+  "importance": 4,
+  "difficulty": 2,
+  "reading_time": "40 min",
+  "prereqs": [
+   "Backpropagation"
+  ],
+  "arxiv": "https://arxiv.org/abs/1912.01703",
+  "code": "https://github.com/pytorch/pytorch",
+  "project": "https://pytorch.org/"
+ },
+ {
+  "theme": "AI_Infrastructure",
+  "order": 4,
+  "title": "Clipper: A Low-Latency Online Prediction Serving System",
+  "authors": "Crankshaw, Wang, Zhou, et al.",
+  "venue": "NSDI",
+  "year": 2017,
+  "subtheme": "Inference Optimization",
+  "importance": 3,
+  "difficulty": 3,
+  "reading_time": "40 min",
+  "prereqs": [],
+  "arxiv": "https://arxiv.org/abs/1612.03079",
+  "code": "https://github.com/ucbrise/clipper",
+  "project": "http://clipper.ai"
+ },
+ {
+  "theme": "AI_Infrastructure",
+  "order": 5,
+  "title": "Gandiva: Introspective Cluster Scheduling for Deep Learning",
+  "authors": "Xiao, Bhardwaj, Ramjee, et al.",
+  "venue": "OSDI",
+  "year": 2018,
+  "subtheme": "GPU Scheduling",
+  "importance": 3,
+  "difficulty": 4,
+  "reading_time": "40 min",
+  "prereqs": [],
+  "arxiv": "",
+  "code": "",
+  "project": ""
+ },
+ {
+  "theme": "AI_Infrastructure",
+  "order": 6,
+  "title": "Ray: A Distributed Framework for Emerging AI Applications",
+  "authors": "Moritz, Nishihara, Wang, et al.",
+  "venue": "OSDI",
+  "year": 2018,
+  "subtheme": "Ray",
+  "importance": 4,
+  "difficulty": 3,
+  "reading_time": "45 min",
+  "prereqs": [],
+  "arxiv": "https://arxiv.org/abs/1712.05889",
+  "code": "https://github.com/ray-project/ray",
+  "project": "https://www.ray.io/"
+ },
+ {
+  "theme": "AI_Infrastructure",
+  "order": 7,
+  "title": "PipeDream: Generalized Pipeline Parallelism for DNN Training",
+  "authors": "Narayanan, Harlap, Phanishayee, et al.",
+  "venue": "SOSP",
+  "year": 2019,
+  "subtheme": "Pipeline Parallelism",
+  "importance": 4,
+  "difficulty": 4,
+  "reading_time": "45 min",
+  "prereqs": [
+   "GPipe: Efficient Training of Giant Neural Networks using Pipeline Parallelism"
+  ],
+  "arxiv": "",
+  "code": "https://github.com/msr-fiddle/pipedream",
+  "project": ""
+ },
+ {
+  "theme": "AI_Infrastructure",
+  "order": 8,
+  "title": "GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding",
+  "authors": "Lepikhin, Lee, Xu, et al.",
+  "venue": "ICLR",
+  "year": 2021,
+  "subtheme": "Model Parallelism",
+  "importance": 4,
+  "difficulty": 4,
+  "reading_time": "45 min",
+  "prereqs": [
+   "PipeDream: Generalized Pipeline Parallelism for DNN Training"
+  ],
+  "arxiv": "https://arxiv.org/abs/2006.16668",
+  "code": "",
+  "project": ""
+ },
+ {
+  "theme": "AI_Infrastructure",
+  "order": 9,
+  "title": "Switch Transformer: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity",
+  "authors": "Fedus, Zoph, Shazeer",
+  "venue": "JMLR",
+  "year": 2022,
+  "subtheme": "Model Parallelism / MoE",
+  "importance": 4,
+  "difficulty": 4,
+  "reading_time": "50 min",
+  "prereqs": [
+   "GShard: Scaling Giant Models with Conditional Computation and Automatic Sharding"
+  ],
+  "arxiv": "https://arxiv.org/abs/2101.03961",
+  "code": "",
+  "project": ""
+ },
+ {
+  "theme": "AI_Infrastructure",
+  "order": 10,
+  "title": "Alpa: Automating Inter- and Intra-Operator Parallelism for Distributed Deep Learning",
+  "authors": "Zheng, Li, Zhang, et al.",
+  "venue": "OSDI",
+  "year": 2022,
+  "subtheme": "Distributed Training",
+  "importance": 4,
+  "difficulty": 5,
+  "reading_time": "55 min",
+  "prereqs": [
+   "Switch Transformer: Scaling to Trillion Parameter Models with Simple and Efficient Sparsity"
+  ],
+  "arxiv": "https://arxiv.org/abs/2201.12023",
+  "code": "https://github.com/alpa-projects/alpa",
+  "project": "https://alpa.ai/"
+ },
+ {
+  "theme": "AI_Infrastructure",
+  "order": 11,
+  "title": "CheckFreq: Frequent, Fine-Grained DNN Checkpointing",
+  "authors": "Mohan, Phanishayee, Chidambaram",
+  "venue": "FAST",
+  "year": 2021,
+  "subtheme": "Checkpointing",
+  "importance": 3,
+  "difficulty": 3,
+  "reading_time": "35 min",
+  "prereqs": [],
+  "arxiv": "",
+  "code": "https://github.com/msr-fiddle/CheckFreq",
+  "project": ""
+ },
+ {
+  "theme": "AI_Infrastructure",
+  "order": 12,
+  "title": "Varuna: Scalable, Low-cost Training of Massive Deep Learning Models",
+  "authors": "Athlur, Saran, Sivathanu, Ramjee, Kwatra",
+  "venue": "EuroSys",
+  "year": 2022,
+  "subtheme": "Elastic Training",
+  "importance": 3,
+  "difficulty": 4,
+  "reading_time": "40 min",
+  "prereqs": [
+   "PipeDream: Generalized Pipeline Parallelism for DNN Training"
+  ],
+  "arxiv": "https://arxiv.org/abs/2111.04007",
+  "code": "https://github.com/microsoft/varuna",
+  "project": ""
+ },
+ {
+  "theme": "AI_Infrastructure",
+  "order": 13,
+  "title": "Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM",
+  "authors": "Narayanan, Shoeybi, Casper, et al.",
+  "venue": "SC",
+  "year": 2021,
+  "subtheme": "Tensor + Pipeline Parallelism",
+  "importance": 4,
+  "difficulty": 5,
+  "reading_time": "55 min",
+  "prereqs": [
+   "Alpa: Automating Inter- and Intra-Operator Parallelism for Distributed Deep Learning"
+  ],
+  "arxiv": "https://arxiv.org/abs/2104.04473",
+  "code": "https://github.com/NVIDIA/Megatron-LM",
+  "project": ""
+ },
+ {
+  "theme": "AI_Infrastructure",
+  "order": 14,
+  "title": "Efficient Memory Management for Large Language Model Serving with PagedAttention",
+  "authors": "Kwon, Li, Zhuang, et al.",
+  "venue": "SOSP",
+  "year": 2023,
+  "subtheme": "Inference Optimization",
+  "importance": 5,
+  "difficulty": 4,
+  "reading_time": "50 min",
+  "prereqs": [
+   "Clipper: A Low-Latency Online Prediction Serving System"
+  ],
+  "arxiv": "https://arxiv.org/abs/2309.06180",
+  "code": "https://github.com/vllm-project/vllm",
+  "project": "https://vllm.ai/"
+ },
+ {
+  "theme": "Multimodal",
+  "order": 1,
+  "title": "Learning Transferable Visual Models From Natural Language Supervision",
+  "authors": "Radford, Kim, Hallacy, et al.",
+  "venue": "ICML",
+  "year": 2021,
+  "subtheme": "CLIP",
+  "importance": 5,
+  "difficulty": 3,
+  "reading_time": "50 min",
+  "prereqs": [
+   "Attention Is All You Need"
+  ],
+  "arxiv": "https://arxiv.org/abs/2103.00020",
+  "code": "https://github.com/openai/CLIP",
+  "project": ""
+ },
+ {
+  "theme": "Multimodal",
+  "order": 2,
+  "title": "ImageBind: One Embedding Space To Bind Them All",
+  "authors": "Girdhar, El-Nouby, Liu, et al.",
+  "venue": "CVPR",
+  "year": 2023,
+  "subtheme": "CLIP / Cross-modal Embeddings",
+  "importance": 3,
+  "difficulty": 3,
+  "reading_time": "35 min",
+  "prereqs": [
+   "Learning Transferable Visual Models From Natural Language Supervision"
+  ],
+  "arxiv": "https://arxiv.org/abs/2305.05665",
+  "code": "https://github.com/facebookresearch/ImageBind",
+  "project": "https://imagebind.metademolab.com/"
+ },
+ {
+  "theme": "Multimodal",
+  "order": 3,
+  "title": "BLIP: Bootstrapping Language-Image Pre-training for Unified Vision-Language Understanding and Generation",
+  "authors": "Li, Li, Xiong, Hoi",
+  "venue": "ICML",
+  "year": 2022,
+  "subtheme": "BLIP",
+  "importance": 4,
+  "difficulty": 3,
+  "reading_time": "40 min",
+  "prereqs": [
+   "Learning Transferable Visual Models From Natural Language Supervision"
+  ],
+  "arxiv": "https://arxiv.org/abs/2201.12086",
+  "code": "https://github.com/salesforce/BLIP",
+  "project": ""
+ },
+ {
+  "theme": "Multimodal",
+  "order": 4,
+  "title": "BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models",
+  "authors": "Li, Li, Savarese, Hoi",
+  "venue": "ICML",
+  "year": 2023,
+  "subtheme": "BLIP-2",
+  "importance": 4,
+  "difficulty": 3,
+  "reading_time": "40 min",
+  "prereqs": [
+   "BLIP: Bootstrapping Language-Image Pre-training for Unified Vision-Language Understanding and Generation"
+  ],
+  "arxiv": "https://arxiv.org/abs/2301.12597",
+  "code": "https://github.com/salesforce/LAVIS",
+  "project": ""
+ },
+ {
+  "theme": "Multimodal",
+  "order": 5,
+  "title": "Flamingo: a Visual Language Model for Few-Shot Learning",
+  "authors": "Alayrac, Donahue, Luc, et al.",
+  "venue": "NeurIPS",
+  "year": 2022,
+  "subtheme": "Flamingo",
+  "importance": 4,
+  "difficulty": 4,
+  "reading_time": "50 min",
+  "prereqs": [
+   "Learning Transferable Visual Models From Natural Language Supervision"
+  ],
+  "arxiv": "https://arxiv.org/abs/2204.14198",
+  "code": "",
+  "project": ""
+ },
+ {
+  "theme": "Multimodal",
+  "order": 6,
+  "title": "Kosmos-1: Language Is Not All You Need: Aligning Perception with Language Models",
+  "authors": "Huang, Dong, Wang, et al.",
+  "venue": "arXiv (Microsoft)",
+  "year": 2023,
+  "subtheme": "Kosmos",
+  "importance": 3,
+  "difficulty": 3,
+  "reading_time": "40 min",
+  "prereqs": [
+   "Flamingo: a Visual Language Model for Few-Shot Learning"
+  ],
+  "arxiv": "https://arxiv.org/abs/2302.14045",
+  "code": "https://github.com/microsoft/unilm/tree/master/kosmos-1",
+  "project": ""
+ },
+ {
+  "theme": "Multimodal",
+  "order": 7,
+  "title": "Visual Instruction Tuning",
+  "authors": "Liu, Li, Wu, Lee",
+  "venue": "NeurIPS",
+  "year": 2023,
+  "subtheme": "LLaVA",
+  "importance": 5,
+  "difficulty": 3,
+  "reading_time": "40 min",
+  "prereqs": [
+   "BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models"
+  ],
+  "arxiv": "https://arxiv.org/abs/2304.08485",
+  "code": "https://github.com/haotian-liu/LLaVA",
+  "project": "https://llava-vl.github.io/"
+ },
+ {
+  "theme": "Multimodal",
+  "order": 8,
+  "title": "MiniGPT-4: Enhancing Vision-Language Understanding with Advanced Large Language Models",
+  "authors": "Zhu, Chen, Shen, Li, Elhoseiny",
+  "venue": "ICLR",
+  "year": 2024,
+  "subtheme": "MiniGPT-4",
+  "importance": 3,
+  "difficulty": 3,
+  "reading_time": "35 min",
+  "prereqs": [
+   "Visual Instruction Tuning"
+  ],
+  "arxiv": "https://arxiv.org/abs/2304.10592",
+  "code": "https://github.com/Vision-CAIR/MiniGPT-4",
+  "project": "https://minigpt-4.github.io/"
+ },
+ {
+  "theme": "Multimodal",
+  "order": 9,
+  "title": "Qwen-VL: A Versatile Vision-Language Model for Understanding, Localization, Text Reading, and Beyond",
+  "authors": "Bai, Bai, Yang, et al.",
+  "venue": "arXiv (Alibaba)",
+  "year": 2023,
+  "subtheme": "Qwen-VL",
+  "importance": 3,
+  "difficulty": 3,
+  "reading_time": "40 min",
+  "prereqs": [
+   "Visual Instruction Tuning"
+  ],
+  "arxiv": "https://arxiv.org/abs/2308.12966",
+  "code": "https://github.com/QwenLM/Qwen-VL",
+  "project": ""
+ },
+ {
+  "theme": "Multimodal",
+  "order": 10,
+  "title": "InternVL: Scaling up Vision Foundation Models and Aligning for Generic Visual-Linguistic Tasks",
+  "authors": "Chen, Wu, Wang, et al.",
+  "venue": "CVPR",
+  "year": 2024,
+  "subtheme": "InternVL",
+  "importance": 3,
+  "difficulty": 4,
+  "reading_time": "45 min",
+  "prereqs": [
+   "Learning Transferable Visual Models From Natural Language Supervision"
+  ],
+  "arxiv": "https://arxiv.org/abs/2312.14238",
+  "code": "https://github.com/OpenGVLab/InternVL",
+  "project": "https://internvl.readthedocs.io/en/latest/"
+ },
+ {
+  "theme": "Multimodal",
+  "order": 11,
+  "title": "Segment Anything",
+  "authors": "Kirillov, Mintun, Ravi, et al.",
+  "venue": "ICCV",
+  "year": 2023,
+  "subtheme": "SAM",
+  "importance": 5,
+  "difficulty": 3,
+  "reading_time": "45 min",
+  "prereqs": [
+   "Learning Transferable Visual Models From Natural Language Supervision"
+  ],
+  "arxiv": "https://arxiv.org/abs/2304.02643",
+  "code": "https://github.com/facebookresearch/segment-anything",
+  "project": "https://segment-anything.com/"
+ },
+ {
+  "theme": "Multimodal",
+  "order": 12,
+  "title": "SAM 2: Segment Anything in Images and Videos",
+  "authors": "Ravi, Gabeur, Hu, et al.",
+  "venue": "ICLR",
+  "year": 2025,
+  "subtheme": "SAM2",
+  "importance": 4,
+  "difficulty": 3,
+  "reading_time": "40 min",
+  "prereqs": [
+   "Segment Anything"
+  ],
+  "arxiv": "https://arxiv.org/abs/2408.00714",
+  "code": "https://github.com/facebookresearch/sam2",
+  "project": "https://ai.meta.com/sam2/"
+ },
+ {
+  "theme": "Multimodal",
+  "order": 13,
+  "title": "Grounding DINO: Marrying DINO with Grounded Pre-Training for Open-Set Object Detection",
+  "authors": "Liu, Zeng, Ren, et al.",
+  "venue": "ECCV",
+  "year": 2024,
+  "subtheme": "GroundingDINO",
+  "importance": 3,
+  "difficulty": 4,
+  "reading_time": "40 min",
+  "prereqs": [
+   "Segment Anything"
+  ],
+  "arxiv": "https://arxiv.org/abs/2303.05499",
+  "code": "https://github.com/IDEA-Research/GroundingDINO",
+  "project": ""
+ },
+ {
+  "theme": "Vision",
+  "order": 1,
+  "title": "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale",
+  "authors": "Dosovitskiy, Beyer, Kolesnikov, et al.",
+  "venue": "ICLR",
+  "year": 2021,
+  "subtheme": "ViT",
+  "importance": 5,
+  "difficulty": 3,
+  "reading_time": "45 min",
+  "prereqs": [
+   "Attention Is All You Need",
+   "Deep Residual Learning for Image Recognition"
+  ],
+  "arxiv": "https://arxiv.org/abs/2010.11929",
+  "code": "https://github.com/google-research/vision_transformer",
+  "project": ""
+ },
+ {
+  "theme": "Vision",
+  "order": 2,
+  "title": "You Only Look Once: Unified, Real-Time Object Detection",
+  "authors": "Redmon, Divvala, Girshick, Farhadi",
+  "venue": "CVPR",
+  "year": 2016,
+  "subtheme": "YOLO",
+  "importance": 4,
+  "difficulty": 3,
+  "reading_time": "40 min",
+  "prereqs": [
+   "Deep Residual Learning for Image Recognition"
+  ],
+  "arxiv": "https://arxiv.org/abs/1506.02640",
+  "code": "https://github.com/pjreddie/darknet",
+  "project": ""
+ },
+ {
+  "theme": "Vision",
+  "order": 3,
+  "title": "Mask R-CNN",
+  "authors": "He, Gkioxari, Doll\u00e1r, Girshick",
+  "venue": "ICCV",
+  "year": 2017,
+  "subtheme": "Mask R-CNN",
+  "importance": 4,
+  "difficulty": 3,
+  "reading_time": "40 min",
+  "prereqs": [
+   "Deep Residual Learning for Image Recognition"
+  ],
+  "arxiv": "https://arxiv.org/abs/1703.06870",
+  "code": "https://github.com/facebookresearch/Detectron",
+  "project": ""
+ },
+ {
+  "theme": "Vision",
+  "order": 4,
+  "title": "End-to-End Object Detection with Transformers",
+  "authors": "Carion, Massa, Synnaeve, et al.",
+  "venue": "ECCV",
+  "year": 2020,
+  "subtheme": "DETR",
+  "importance": 4,
+  "difficulty": 4,
+  "reading_time": "45 min",
+  "prereqs": [
+   "Attention Is All You Need",
+   "Mask R-CNN"
+  ],
+  "arxiv": "https://arxiv.org/abs/2005.12872",
+  "code": "https://github.com/facebookresearch/detr",
+  "project": ""
+ },
+ {
+  "theme": "Vision",
+  "order": 5,
+  "title": "Swin Transformer: Hierarchical Vision Transformer using Shifted Windows",
+  "authors": "Liu, Lin, Cao, et al.",
+  "venue": "ICCV",
+  "year": 2021,
+  "subtheme": "Swin Transformer",
+  "importance": 4,
+  "difficulty": 4,
+  "reading_time": "45 min",
+  "prereqs": [
+   "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale"
+  ],
+  "arxiv": "https://arxiv.org/abs/2103.14030",
+  "code": "https://github.com/microsoft/Swin-Transformer",
+  "project": ""
+ },
+ {
+  "theme": "Vision",
+  "order": 6,
+  "title": "Emerging Properties in Self-Supervised Vision Transformers",
+  "authors": "Caron, Touvron, Misra, et al.",
+  "venue": "ICCV",
+  "year": 2021,
+  "subtheme": "DINO",
+  "importance": 4,
+  "difficulty": 4,
+  "reading_time": "40 min",
+  "prereqs": [
+   "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale"
+  ],
+  "arxiv": "https://arxiv.org/abs/2104.14294",
+  "code": "https://github.com/facebookresearch/dino",
+  "project": ""
+ },
+ {
+  "theme": "Vision",
+  "order": 7,
+  "title": "Masked Autoencoders Are Scalable Vision Learners",
+  "authors": "He, Chen, Xie, et al.",
+  "venue": "CVPR",
+  "year": 2022,
+  "subtheme": "Self-Supervised Vision",
+  "importance": 4,
+  "difficulty": 3,
+  "reading_time": "40 min",
+  "prereqs": [
+   "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale"
+  ],
+  "arxiv": "https://arxiv.org/abs/2111.06377",
+  "code": "https://github.com/facebookresearch/mae",
+  "project": ""
+ },
+ {
+  "theme": "Vision",
+  "order": 8,
+  "title": "Segment Anything",
+  "authors": "Kirillov, Mintun, Ravi, et al.",
+  "venue": "ICCV",
+  "year": 2023,
+  "subtheme": "Segment Anything",
+  "importance": 5,
+  "difficulty": 3,
+  "reading_time": "45 min",
+  "prereqs": [
+   "Swin Transformer: Hierarchical Vision Transformer using Shifted Windows"
+  ],
+  "arxiv": "https://arxiv.org/abs/2304.02643",
+  "code": "https://github.com/facebookresearch/segment-anything",
+  "project": "https://segment-anything.com/"
+ },
+ {
+  "theme": "Vision",
+  "order": 9,
+  "title": "Scalable Diffusion Models with Transformers",
+  "authors": "Peebles, Xie",
+  "venue": "ICCV",
+  "year": 2023,
+  "subtheme": "Diffusion Transformers",
+  "importance": 4,
+  "difficulty": 4,
+  "reading_time": "40 min",
+  "prereqs": [
+   "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale"
+  ],
+  "arxiv": "https://arxiv.org/abs/2212.09748",
+  "code": "https://github.com/facebookresearch/DiT",
+  "project": "https://www.wpeebles.com/DiT"
+ },
+ {
+  "theme": "Diffusion",
+  "order": 1,
+  "title": "Denoising Diffusion Probabilistic Models",
+  "authors": "Ho, Jain, Abbeel",
+  "venue": "NeurIPS",
+  "year": 2020,
+  "subtheme": "DDPM",
+  "importance": 5,
+  "difficulty": 4,
+  "reading_time": "55 min",
+  "prereqs": [],
+  "arxiv": "https://arxiv.org/abs/2006.11239",
+  "code": "https://github.com/hojonathanho/diffusion",
+  "project": "https://hojonathanho.github.io/diffusion/"
+ },
+ {
+  "theme": "Diffusion",
+  "order": 2,
+  "title": "Denoising Diffusion Implicit Models",
+  "authors": "Song, Meng, Ermon",
+  "venue": "ICLR",
+  "year": 2021,
+  "subtheme": "Sampling",
+  "importance": 4,
+  "difficulty": 4,
+  "reading_time": "40 min",
+  "prereqs": [
+   "Denoising Diffusion Probabilistic Models"
+  ],
+  "arxiv": "https://arxiv.org/abs/2010.02502",
+  "code": "https://github.com/ermongroup/ddim",
+  "project": ""
+ },
+ {
+  "theme": "Diffusion",
+  "order": 3,
+  "title": "Classifier-Free Diffusion Guidance",
+  "authors": "Ho, Salimans",
+  "venue": "NeurIPS Workshop",
+  "year": 2021,
+  "subtheme": "Guidance",
+  "importance": 4,
+  "difficulty": 3,
+  "reading_time": "25 min",
+  "prereqs": [
+   "Denoising Diffusion Probabilistic Models"
+  ],
+  "arxiv": "https://arxiv.org/abs/2207.12598",
+  "code": "",
+  "project": ""
+ },
+ {
+  "theme": "Diffusion",
+  "order": 4,
+  "title": "High-Resolution Image Synthesis with Latent Diffusion Models",
+  "authors": "Rombach, Blattmann, Lorenz, Esser, Ommer",
+  "venue": "CVPR",
+  "year": 2022,
+  "subtheme": "Latent Diffusion / Stable Diffusion",
+  "importance": 5,
+  "difficulty": 4,
+  "reading_time": "50 min",
+  "prereqs": [
+   "Denoising Diffusion Probabilistic Models"
+  ],
+  "arxiv": "https://arxiv.org/abs/2112.10752",
+  "code": "https://github.com/CompVis/latent-diffusion",
+  "project": "https://ommer-lab.com/research/latent-diffusion-models/"
+ },
+ {
+  "theme": "Diffusion",
+  "order": 5,
+  "title": "Photorealistic Text-to-Image Diffusion Models with Deep Language Understanding",
+  "authors": "Saharia, Chan, Saxena, et al.",
+  "venue": "NeurIPS",
+  "year": 2022,
+  "subtheme": "Imagen",
+  "importance": 4,
+  "difficulty": 4,
+  "reading_time": "45 min",
+  "prereqs": [
+   "Classifier-Free Diffusion Guidance"
+  ],
+  "arxiv": "https://arxiv.org/abs/2205.11487",
+  "code": "",
+  "project": "https://imagen.research.google/"
+ },
+ {
+  "theme": "Diffusion",
+  "order": 6,
+  "title": "DreamBooth: Fine Tuning Text-to-Image Diffusion Models for Subject-Driven Generation",
+  "authors": "Ruiz, Li, Jampani, et al.",
+  "venue": "CVPR",
+  "year": 2023,
+  "subtheme": "DreamBooth",
+  "importance": 4,
+  "difficulty": 3,
+  "reading_time": "35 min",
+  "prereqs": [
+   "High-Resolution Image Synthesis with Latent Diffusion Models"
+  ],
+  "arxiv": "https://arxiv.org/abs/2208.12242",
+  "code": "",
+  "project": "https://dreambooth.github.io/"
+ },
+ {
+  "theme": "Diffusion",
+  "order": 7,
+  "title": "Adding Conditional Control to Text-to-Image Diffusion Models",
+  "authors": "Zhang, Rao, Agrawala",
+  "venue": "ICCV",
+  "year": 2023,
+  "subtheme": "ControlNet",
+  "importance": 5,
+  "difficulty": 3,
+  "reading_time": "40 min",
+  "prereqs": [
+   "High-Resolution Image Synthesis with Latent Diffusion Models"
+  ],
+  "arxiv": "https://arxiv.org/abs/2302.05543",
+  "code": "https://github.com/lllyasviel/ControlNet",
+  "project": ""
+ },
+ {
+  "theme": "Diffusion",
+  "order": 8,
+  "title": "Scalable Diffusion Models with Transformers",
+  "authors": "Peebles, Xie",
+  "venue": "ICCV",
+  "year": 2023,
+  "subtheme": "DiT",
+  "importance": 4,
+  "difficulty": 4,
+  "reading_time": "40 min",
+  "prereqs": [
+   "High-Resolution Image Synthesis with Latent Diffusion Models",
+   "An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale"
+  ],
+  "arxiv": "https://arxiv.org/abs/2212.09748",
+  "code": "https://github.com/facebookresearch/DiT",
+  "project": "https://www.wpeebles.com/DiT"
+ },
+ {
+  "theme": "Diffusion",
+  "order": 9,
+  "title": "Scaling Rectified Flow Transformers for High-Resolution Image Synthesis",
+  "authors": "Esser, Kulal, Blattmann, et al.",
+  "venue": "ICML",
+  "year": 2024,
+  "subtheme": "Flux / Stable Diffusion 3",
+  "importance": 4,
+  "difficulty": 4,
+  "reading_time": "45 min",
+  "prereqs": [
+   "Scalable Diffusion Models with Transformers"
+  ],
+  "arxiv": "https://arxiv.org/abs/2403.03206",
+  "code": "https://github.com/Stability-AI/sd3-ref",
+  "project": ""
+ },
+ {
+  "theme": "Robotics",
+  "order": 1,
+  "title": "Recurrent World Models Facilitate Policy Evolution",
+  "authors": "Ha, Schmidhuber",
+  "venue": "NeurIPS",
+  "year": 2018,
+  "subtheme": "World Models",
+  "importance": 4,
+  "difficulty": 3,
+  "reading_time": "40 min",
+  "prereqs": [],
+  "arxiv": "https://arxiv.org/abs/1809.01999",
+  "code": "",
+  "project": "https://worldmodels.github.io/"
+ },
+ {
+  "theme": "Robotics",
+  "order": 2,
+  "title": "RT-1: Robotics Transformer for Real-World Control at Scale",
+  "authors": "Brohan, Brown, Carbajal, et al.",
+  "venue": "arXiv (Google)",
+  "year": 2022,
+  "subtheme": "RT-1",
+  "importance": 5,
+  "difficulty": 3,
+  "reading_time": "45 min",
+  "prereqs": [
+   "Attention Is All You Need"
+  ],
+  "arxiv": "https://arxiv.org/abs/2212.06817",
+  "code": "https://github.com/google-research/robotics_transformer",
+  "project": "https://robotics-transformer1.github.io"
+ },
+ {
+  "theme": "Robotics",
+  "order": 3,
+  "title": "PaLM-E: An Embodied Multimodal Language Model",
+  "authors": "Driess, Xia, Sajjadi, et al.",
+  "venue": "ICML",
+  "year": 2023,
+  "subtheme": "PaLM-E",
+  "importance": 4,
+  "difficulty": 4,
+  "reading_time": "50 min",
+  "prereqs": [
+   "RT-1: Robotics Transformer for Real-World Control at Scale",
+   "PaLM: Scaling Language Modeling with Pathways"
+  ],
+  "arxiv": "https://arxiv.org/abs/2303.03378",
+  "code": "",
+  "project": "https://palm-e.github.io"
+ },
+ {
+  "theme": "Robotics",
+  "order": 4,
+  "title": "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control",
+  "authors": "Brohan, Brown, Carbajal, et al.",
+  "venue": "arXiv (Google DeepMind)",
+  "year": 2023,
+  "subtheme": "RT-2",
+  "importance": 5,
+  "difficulty": 4,
+  "reading_time": "45 min",
+  "prereqs": [
+   "RT-1: Robotics Transformer for Real-World Control at Scale",
+   "PaLM-E: An Embodied Multimodal Language Model"
+  ],
+  "arxiv": "https://arxiv.org/abs/2307.15818",
+  "code": "",
+  "project": "https://robotics-transformer2.github.io"
+ },
+ {
+  "theme": "Robotics",
+  "order": 5,
+  "title": "Learning Fine-Grained Bimanual Manipulation with Low-Cost Hardware",
+  "authors": "Zhao, Kumar, Levine, Finn",
+  "venue": "RSS",
+  "year": 2023,
+  "subtheme": "ACT / ALOHA",
+  "importance": 4,
+  "difficulty": 3,
+  "reading_time": "40 min",
+  "prereqs": [],
+  "arxiv": "https://arxiv.org/abs/2304.13705",
+  "code": "https://github.com/tonyzhaozh/act",
+  "project": "https://tonyzhaozh.github.io/aloha/"
+ },
+ {
+  "theme": "Robotics",
+  "order": 6,
+  "title": "Diffusion Policy: Visuomotor Policy Learning via Action Diffusion",
+  "authors": "Chi, Xu, Feng, et al.",
+  "venue": "RSS",
+  "year": 2023,
+  "subtheme": "Diffusion Policy",
+  "importance": 4,
+  "difficulty": 4,
+  "reading_time": "45 min",
+  "prereqs": [
+   "Denoising Diffusion Probabilistic Models"
+  ],
+  "arxiv": "https://arxiv.org/abs/2303.04137",
+  "code": "https://github.com/real-stanford/diffusion_policy",
+  "project": "https://diffusion-policy.cs.columbia.edu"
+ },
+ {
+  "theme": "Robotics",
+  "order": 7,
+  "title": "OpenVLA: An Open-Source Vision-Language-Action Model",
+  "authors": "Kim, Pertsch, Karamcheti, et al.",
+  "venue": "CoRL",
+  "year": 2024,
+  "subtheme": "OpenVLA",
+  "importance": 4,
+  "difficulty": 4,
+  "reading_time": "45 min",
+  "prereqs": [
+   "RT-2: Vision-Language-Action Models Transfer Web Knowledge to Robotic Control"
+  ],
+  "arxiv": "https://arxiv.org/abs/2406.09246",
+  "code": "https://github.com/openvla/openvla",
+  "project": "https://openvla.github.io"
+ },
+ {
+  "theme": "Robotics",
+  "order": 8,
+  "title": "\u03c00: A Vision-Language-Action Flow Model for General Robot Control",
+  "authors": "Black, Brown, Driess, et al.",
+  "venue": "arXiv (Physical Intelligence)",
+  "year": 2024,
+  "subtheme": "Pi0",
+  "importance": 4,
+  "difficulty": 4,
+  "reading_time": "45 min",
+  "prereqs": [
+   "OpenVLA: An Open-Source Vision-Language-Action Model",
+   "Diffusion Policy: Visuomotor Policy Learning via Action Diffusion"
+  ],
+  "arxiv": "https://arxiv.org/abs/2410.24164",
+  "code": "https://github.com/Physical-Intelligence/openpi",
+  "project": "https://www.pi.website/blog/pi0"
+ },
+ {
+  "theme": "Robotics",
+  "order": 9,
+  "title": "Genie: Generative Interactive Environments",
+  "authors": "Bruce, Dennis, Edwards, et al.",
+  "venue": "ICML",
+  "year": 2024,
+  "subtheme": "World Models / Physical AI",
+  "importance": 3,
+  "difficulty": 4,
+  "reading_time": "40 min",
+  "prereqs": [
+   "World Models"
+  ],
+  "arxiv": "https://arxiv.org/abs/2402.15391",
+  "code": "",
+  "project": "https://sites.google.com/view/genie-2024/"
+ }
+]
